@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.key
+*.crt
+*.pem
+
+# State (runtime data, not for repo)
+state/
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

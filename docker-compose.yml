@@ -1,0 +1,17 @@
+services:
+  argos:
+    build: .
+    container_name: argos
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HOST_PROC: /host/proc
+      HOST_SYS: /host/sys
+    volumes:
+      - ./state:/app/state
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /proc:/host/proc:ro
+      - /sys:/host/sys:ro
+    network_mode: host
+    pid: host
+    privileged: true
